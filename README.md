@@ -12,13 +12,13 @@ It is using a public tenant on PactFlow, which you can access [here](https://tes
 
 The project uses a Makefile to simulate a very simple build pipeline with two stages - test and deploy.
 
-* Test
-  * Run tests (including the pact tests that generate the contract)
-  * Publish pacts, associating the consumer version with the name of the current branch
-  * Check if we are safe to deploy to prod (ie. has the pact content been successfully verified)
-* Deploy (only from master)
-  * Deploy app (just pretend for the purposes of this example!)
-  * Record the deployment in the Pact Broker
+- Test
+  - Run tests (including the pact tests that generate the contract)
+  - Publish pacts, associating the consumer version with the name of the current branch
+  - Check if we are safe to deploy to prod (ie. has the pact content been successfully verified)
+- Deploy (only from master)
+  - Deploy app (just pretend for the purposes of this example!)
+  - Record the deployment in the Pact Broker
 
 ## Tech Stack
 
@@ -85,5 +85,5 @@ npm run dev
 
 ## Pact use cases
 
-* `make test` — run the pact test locally
-* `make fake_ci` — run the CI process locally
+- `make test` — run the pact test locally
+- `make fake_ci` — run the CI process locally
